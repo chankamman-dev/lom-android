@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.jpg" alt="活俠傳" width="100%"></p>
 
-<p align="center"><a href="README.md">中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">中文</a> · <a href="README.en.md">English</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a></p>
 
 <h1 align="center">活俠傳 · Android ネイティブ版</h1>
 
@@ -10,6 +10,7 @@ Steam 版『活俠傳 Legend of Mortal』を arm64 の Android アプリとし�
 </p>
 
 <p align="center">
+<a href="../../releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/%E2%AC%87_APK_%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v1.0.0_(387_MB)-2ea44f"></a>
 <img alt="Unity 2020.3.49" src="https://img.shields.io/badge/Unity-2020.3.49f1-555">
 <img alt="IL2CPP arm64" src="https://img.shields.io/badge/IL2CPP-arm64--v8a-7a4">
 <img alt="GLES3" src="https://img.shields.io/badge/Graphics-GLES3-46a">

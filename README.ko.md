@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.jpg" alt="활협전" width="100%"></p>
 
-<p align="center"><a href="README.md">中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b></p>
+<p align="center"><a href="README.md">中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b></p>
 
 <h1 align="center">활협전 · 안드로이드 네이티브 버전</h1>
 
@@ -10,6 +10,7 @@ Steam 판 『활협전 Legend of Mortal』을 arm64 안드로이드 앱으로 �
 </p>
 
 <p align="center">
+<a href="../../releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/%E2%AC%87_APK_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-v1.0.0_(387_MB)-2ea44f"></a>
 <img alt="Unity 2020.3.49" src="https://img.shields.io/badge/Unity-2020.3.49f1-555">
 <img alt="IL2CPP arm64" src="https://img.shields.io/badge/IL2CPP-arm64--v8a-7a4">
 <img alt="GLES3" src="https://img.shields.io/badge/Graphics-GLES3-46a">

@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/banner.jpg" alt="活侠传" width="100%"></p>
 
-<p align="center"><b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><b>中文</b> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
 <h1 align="center">活侠传 · 安卓原生版</h1>
 
@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+<a href="../../releases/latest"><img alt="下载 APK" src="https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD_APK-v1.0.0_(387_MB)-2ea44f"></a>
 <img alt="Unity 2020.3.49" src="https://img.shields.io/badge/Unity-2020.3.49f1-555">
 <img alt="IL2CPP arm64" src="https://img.shields.io/badge/IL2CPP-arm64--v8a-7a4">
 <img alt="GLES3" src="https://img.shields.io/badge/Graphics-GLES3-46a">
